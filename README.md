@@ -1,6 +1,6 @@
 <div align="center">
 
-**独立开发者 · NekoBox / NatPunch 作者 · sing-box GUI 客户端**
+**独立开发者 · Sbox-XD / 墨枢云境 作者 · sing-box GUI 客户端**
 
 </div>
 
